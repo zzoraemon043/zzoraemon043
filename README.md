@@ -153,6 +153,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [jkroso/parse-duration#83](https://github.com/jkroso/parse-duration/pull/83): read the narrow Russian month and week names (м., н.) that Intl.DurationFormat prints
 - [dgorissen/pycel#184](https://github.com/dgorissen/pycel/pull/184): RIGHT() with num_chars between 0 and 1 returns an empty string like Excel instead of the whole text
 - [Salamek/cron-descriptor#131](https://github.com/Salamek/cron-descriptor/pull/131): convert only a leading 0/ or 1/ to */, so later list items like 10/20 are described correctly
+- [EvanHahn/HumanizeDuration.js#248](https://github.com/EvanHahn/HumanizeDuration.js/pull/248): fix Slovenian plural forms for counts such as 11, 12, 13, 21 and 22
 
 </details>
 
