@@ -156,6 +156,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [EvanHahn/HumanizeDuration.js#248](https://github.com/EvanHahn/HumanizeDuration.js/pull/248): fix Slovenian plural forms for counts such as 11, 12, 13, 21 and 22
 - [ironcalc/IronCalc#1823](https://github.com/ironcalc/IronCalc/pull/1823): make UPPER, LOWER and PROPER map one character to one character like Excel (ß, ﬁ, İ)
 - [mozman/ezdxf#1494](https://github.com/mozman/ezdxf/pull/1494): use the default relative tolerance in the C intersection_ray_ray_3d, so lines 0.5 units apart are no longer reported as intersecting
+- [greggman/twgl.js#249](https://github.com/greggman/twgl.js/pull/249): point the 3D F's front, back, top and bottom normals outward, matching the triangle winding
 
 </details>
 
