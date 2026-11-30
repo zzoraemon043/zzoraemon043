@@ -167,6 +167,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dilshod/xlsx2csv#326](https://github.com/dilshod/xlsx2csv/pull/326): print `hh` as a two-digit hour in date formats, 12-hour with AM/PM and 24-hour otherwise, like Excel
 - [bitranox/igittigitt#55](https://github.com/bitranox/igittigitt/pull/55): read a nested `.gitignore` even when a parent rule ignores its file name, so `*` / `!*/` whitelists in subdirectories work like git
 - [translate/translate#6786](https://github.com/translate/translate/pull/6786): read and write the `\a`, `\b`, `\f` and `\v` escapes in PO files like GNU gettext
+- [greggman/twgl.js#250](https://github.com/greggman/twgl.js/pull/250): point the crescent's normals out of its surface
 
 </details>
 
