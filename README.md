@@ -170,6 +170,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [greggman/twgl.js#250](https://github.com/greggman/twgl.js/pull/250): point the crescent's normals out of its surface
 - [bradymholt/cRonstrue#457](https://github.com/bradymholt/cRonstrue/pull/457): say "and" once before a day in a day-of-week list with a step
 - [bradymholt/cron-expression-descriptor#229](https://github.com/bradymholt/cron-expression-descriptor/pull/229): describe each item of a list that has a step in it
+- [ExcelDataReader/ExcelDataReader#796](https://github.com/ExcelDataReader/ExcelDataReader/pull/796): read `aaa` and `aaaa` as day of the week codes, so formats such as `(aaa)` or `[$-411]aaaa` are detected as dates
 
 </details>
 
