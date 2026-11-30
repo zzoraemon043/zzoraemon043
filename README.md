@@ -161,6 +161,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dgorissen/pycel#185](https://github.com/dgorissen/pycel/pull/185): return #NUM! from FACT() at 171 and FACTDOUBLE() at 301 like Excel, and stop FACTDOUBLE() from wrapping around in int64 from 34!!
 - [bitranox/igittigitt#54](https://github.com/bitranox/igittigitt/pull/54): keep the trailing slash of patterns ending in `/**/`, so `d/**/` ignores only directories under `d` like git
 - [ironcalc/IronCalc#1828](https://github.com/ironcalc/IronCalc/pull/1828): return #NUM! from POWER and ^ when a positive exponent overflows, like Excel, instead of #DIV/0!
+- [juliangruber/brace-expansion#173](https://github.com/juliangruber/brace-expansion/pull/173): decide zero padding from the sequence endpoints only, so `{1..10..02}` gives `1 3 5 7 9` like Bash
 
 </details>
 
