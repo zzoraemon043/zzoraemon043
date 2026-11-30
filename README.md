@@ -164,6 +164,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [juliangruber/brace-expansion#173](https://github.com/juliangruber/brace-expansion/pull/173): decide zero padding from the sequence endpoints only, so `{1..10..02}` gives `1 3 5 7 9` like Bash
 - [dgorissen/pycel#186](https://github.com/dgorissen/pycel/pull/186): return #NUM! from BITAND, BITOR and BITXOR for fractional or too large arguments, and truncate the shift amount of BITLSHIFT and BITRSHIFT, like Excel
 - [dilshod/xlsx2csv#325](https://github.com/dilshod/xlsx2csv/pull/325): print weekday names for `ddd` and `dddd` in date formats instead of the day of the month
+- [dilshod/xlsx2csv#326](https://github.com/dilshod/xlsx2csv/pull/326): print `hh` as a two-digit hour in date formats, 12-hour with AM/PM and 24-hour otherwise, like Excel
 
 </details>
 
