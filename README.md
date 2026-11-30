@@ -162,6 +162,8 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bitranox/igittigitt#54](https://github.com/bitranox/igittigitt/pull/54): keep the trailing slash of patterns ending in `/**/`, so `d/**/` ignores only directories under `d` like git
 - [ironcalc/IronCalc#1828](https://github.com/ironcalc/IronCalc/pull/1828): return #NUM! from POWER and ^ when a positive exponent overflows, like Excel, instead of #DIV/0!
 - [juliangruber/brace-expansion#173](https://github.com/juliangruber/brace-expansion/pull/173): decide zero padding from the sequence endpoints only, so `{1..10..02}` gives `1 3 5 7 9` like Bash
+- [dgorissen/pycel#186](https://github.com/dgorissen/pycel/pull/186): return #NUM! from BITAND, BITOR and BITXOR for fractional or too large arguments, and truncate the shift amount of BITLSHIFT and BITRSHIFT, like Excel
+- [dilshod/xlsx2csv#325](https://github.com/dilshod/xlsx2csv/pull/325): print weekday names for `ddd` and `dddd` in date formats instead of the day of the month
 
 </details>
 
