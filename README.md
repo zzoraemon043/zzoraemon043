@@ -168,6 +168,8 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bitranox/igittigitt#55](https://github.com/bitranox/igittigitt/pull/55): read a nested `.gitignore` even when a parent rule ignores its file name, so `*` / `!*/` whitelists in subdirectories work like git
 - [translate/translate#6786](https://github.com/translate/translate/pull/6786): read and write the `\a`, `\b`, `\f` and `\v` escapes in PO files like GNU gettext
 - [greggman/twgl.js#250](https://github.com/greggman/twgl.js/pull/250): point the crescent's normals out of its surface
+- [bradymholt/cRonstrue#457](https://github.com/bradymholt/cRonstrue/pull/457): say "and" once before a day in a day-of-week list with a step
+- [bradymholt/cron-expression-descriptor#229](https://github.com/bradymholt/cron-expression-descriptor/pull/229): describe each item of a list that has a step in it
 
 </details>
 
