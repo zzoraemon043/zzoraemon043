@@ -165,6 +165,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dgorissen/pycel#186](https://github.com/dgorissen/pycel/pull/186): return #NUM! from BITAND, BITOR and BITXOR for fractional or too large arguments, and truncate the shift amount of BITLSHIFT and BITRSHIFT, like Excel
 - [dilshod/xlsx2csv#325](https://github.com/dilshod/xlsx2csv/pull/325): print weekday names for `ddd` and `dddd` in date formats instead of the day of the month
 - [dilshod/xlsx2csv#326](https://github.com/dilshod/xlsx2csv/pull/326): print `hh` as a two-digit hour in date formats, 12-hour with AM/PM and 24-hour otherwise, like Excel
+- [bitranox/igittigitt#55](https://github.com/bitranox/igittigitt/pull/55): read a nested `.gitignore` even when a parent rule ignores its file name, so `*` / `!*/` whitelists in subdirectories work like git
 
 </details>
 
