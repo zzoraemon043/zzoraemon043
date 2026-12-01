@@ -174,6 +174,8 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [tafia/calamine#831](https://github.com/tafia/calamine/pull/831): read `aaa` and `aaaa` as day of the week tokens, so formats such as `(aaa)` or `[$-411]aaaa` are detected as dates
 - [ironcalc/IronCalc#1838](https://github.com/ironcalc/IronCalc/pull/1838): return #DIV/0! from NPV when the rate is -1, like Excel, instead of #NUM!
 - [tafia/calamine#836](https://github.com/tafia/calamine/pull/836): read `bb` and `bbbb` as Buddhist era year tokens, so formats such as `bbbb/mm/dd` are detected as dates
+- [ExcelDataReader/ExcelDataReader#798](https://github.com/ExcelDataReader/ExcelDataReader/pull/798): read `b` and `bb` as Buddhist era year codes, so formats such as `bbbb/mm/dd` are detected as dates
+- [AlaSQL/alasql#3198](https://github.com/AlaSQL/alasql/pull/3198): fix the SyntaxError from CASE in UPDATE, DELETE and CHECK constraints
 
 </details>
 
