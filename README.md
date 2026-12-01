@@ -171,6 +171,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cRonstrue#457](https://github.com/bradymholt/cRonstrue/pull/457): say "and" once before a day in a day-of-week list with a step
 - [bradymholt/cron-expression-descriptor#229](https://github.com/bradymholt/cron-expression-descriptor/pull/229): describe each item of a list that has a step in it
 - [ExcelDataReader/ExcelDataReader#796](https://github.com/ExcelDataReader/ExcelDataReader/pull/796): read `aaa` and `aaaa` as day of the week codes, so formats such as `(aaa)` or `[$-411]aaaa` are detected as dates
+- [tafia/calamine#831](https://github.com/tafia/calamine/pull/831): read `aaa` and `aaaa` as day of the week tokens, so formats such as `(aaa)` or `[$-411]aaaa` are detected as dates
 
 </details>
 
