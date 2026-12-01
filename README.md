@@ -176,6 +176,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [tafia/calamine#836](https://github.com/tafia/calamine/pull/836): read `bb` and `bbbb` as Buddhist era year tokens, so formats such as `bbbb/mm/dd` are detected as dates
 - [ExcelDataReader/ExcelDataReader#798](https://github.com/ExcelDataReader/ExcelDataReader/pull/798): read `b` and `bb` as Buddhist era year codes, so formats such as `bbbb/mm/dd` are detected as dates
 - [AlaSQL/alasql#3198](https://github.com/AlaSQL/alasql/pull/3198): fix the SyntaxError from CASE in UPDATE, DELETE and CHECK constraints
+- [MathNya/umya-spreadsheet#431](https://github.com/MathNya/umya-spreadsheet/pull/431): keep the letter case of `AM/PM` and read `A/P` in date formats, so `h:mm AM/PM` prints `6:00 PM` like Excel
 
 </details>
 
