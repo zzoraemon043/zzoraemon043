@@ -178,6 +178,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [AlaSQL/alasql#3198](https://github.com/AlaSQL/alasql/pull/3198): fix the SyntaxError from CASE in UPDATE, DELETE and CHECK constraints
 - [MathNya/umya-spreadsheet#431](https://github.com/MathNya/umya-spreadsheet/pull/431): keep the letter case of `AM/PM` and read `A/P` in date formats, so `h:mm AM/PM` prints `6:00 PM` like Excel
 - [Salamek/cron-descriptor#133](https://github.com/Salamek/cron-descriptor/pull/133): describe a list that starts with a step item, and say "only on" when a day-of-week list starting with `*/N` is combined with a day of month
+- [dgorissen/pycel#187](https://github.com/dgorissen/pycel/pull/187): stop ROUND(), ROUNDDOWN() and ROUNDUP() from raising `InvalidOperation` for a large `num_digits`, and return #NUM! when ROUNDUP() overflows, like Excel
 
 </details>
 
