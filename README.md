@@ -179,6 +179,8 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [MathNya/umya-spreadsheet#431](https://github.com/MathNya/umya-spreadsheet/pull/431): keep the letter case of `AM/PM` and read `A/P` in date formats, so `h:mm AM/PM` prints `6:00 PM` like Excel
 - [Salamek/cron-descriptor#133](https://github.com/Salamek/cron-descriptor/pull/133): describe a list that starts with a step item, and say "only on" when a day-of-week list starting with `*/N` is combined with a day of month
 - [dgorissen/pycel#187](https://github.com/dgorissen/pycel/pull/187): stop ROUND(), ROUNDDOWN() and ROUNDUP() from raising `InvalidOperation` for a large `num_digits`, and return #NUM! when ROUNDUP() overflows, like Excel
+- [tafia/calamine#840](https://github.com/tafia/calamine/pull/840): read `e` and `g` as era year and era name tokens, so formats such as `ggge` or `[$-404]e` are detected as dates
+- [dgorissen/pycel#188](https://github.com/dgorissen/pycel/pull/188): return #NUM! from BITLSHIFT() and BITRSHIFT() when the result goes past 48 bits, and match Excel for zero and large shifts
 
 </details>
 
