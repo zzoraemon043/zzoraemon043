@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-37 merged pull requests, including:
+116 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -75,7 +75,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [gpac/mp4box.js#572](https://github.com/gpac/mp4box.js/pull/572): stop seek from throwing on a track without samples
 
 <details>
-<summary>29 more</summary>
+<summary>110 more</summary>
 
 - [EasyLive2D/live2d-py#149](https://github.com/EasyLive2D/live2d-py/pull/149): fix a silent crash when a Live2D model's texture is missing (OpenGL backend)
 - [Kitware/vtk-js#3687](https://github.com/Kitware/vtk-js/pull/3687): fix errors in the KeyboardCameraManipulator example
@@ -152,6 +152,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [i18next/i18next-cli#340](https://github.com/i18next/i18next-cli/pull/340): quote adjacent literal braces as one ICU quoted text, so {} and {' round-trip
 - [jkroso/parse-duration#83](https://github.com/jkroso/parse-duration/pull/83): read the narrow Russian month and week names (м., н.) that Intl.DurationFormat prints
 - [dgorissen/pycel#184](https://github.com/dgorissen/pycel/pull/184): RIGHT() with num_chars between 0 and 1 returns an empty string like Excel instead of the whole text
+- [Salamek/cron-descriptor#140](https://github.com/Salamek/cron-descriptor/pull/140): describe the start of a step in the cs_CZ, pt_PT, sk_SK and ta_IN translations
 - [Salamek/cron-descriptor#131](https://github.com/Salamek/cron-descriptor/pull/131): convert only a leading 0/ or 1/ to */, so later list items like 10/20 are described correctly
 - [EvanHahn/HumanizeDuration.js#248](https://github.com/EvanHahn/HumanizeDuration.js/pull/248): fix Slovenian plural forms for counts such as 11, 12, 13, 21 and 22
 - [ironcalc/IronCalc#1823](https://github.com/ironcalc/IronCalc/pull/1823): make UPPER, LOWER and PROPER map one character to one character like Excel (ß, ﬁ, İ)
@@ -230,7 +231,7 @@ Private repositories. For complete AICL/達楓/青蘋果 (repair in progress) se
 | [hexsleuth](https://github.com/zzoraemon043/hexsleuth) | 讓 AI 從樣本檔推導二進位檔案格式，產出規格書、解析程式與測試（[npm](https://www.npmjs.com/package/hexsleuth)） |
 | [layerdesk](https://github.com/zzoraemon043/layerdesk) | 在瀏覽器整理 PSD 圖層並存回，檢查 Live2D／Spine 拆件問題（[線上試用](https://zzoraemon043.github.io/layerdesk/)） |
 
-其他作品：sqlpane、zhtw-guard、Dev Workbench、Web Mock Studio、opsleuth（說明見上方英文區）。已有 25 個 PR 合併進 PlayCanvas、DuckDB、Dexie、Cherry Studio 等開源專案。
+其他作品：sqlpane、zhtw-guard、Dev Workbench、Web Mock Studio、opsleuth（說明見上方英文區）。已有 116 個 PR 合併進 PlayCanvas、DuckDB、Dexie、Cherry Studio 等開源專案。
 
 <!-- 暫時隱藏
 ### 特殊貢獻
