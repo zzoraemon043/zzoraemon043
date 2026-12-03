@@ -185,6 +185,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [taoqf/node-html-parser#336](https://github.com/taoqf/node-html-parser/pull/336): keep `classList` in sync with the `class` attribute after `setAttribute`, `removeAttribute` and `setAttributes`
 - [convert-units/convert-units#376](https://github.com/convert-units/convert-units/pull/376): use the exact foot and US fluid ounce definitions for length, area, volume and volume flow rate conversions
 - [cpburnz/python-pathspec#189](https://github.com/cpburnz/python-pathspec/pull/189): make a trailing `***/` match only directories below it, like Git and `**/`
+- [bradymholt/cRonstrue#460](https://github.com/bradymholt/cRonstrue/pull/460): start each Japanese part that follows the time with 、, so day, month and last-day descriptions no longer run into the text before them
 
 </details>
 
