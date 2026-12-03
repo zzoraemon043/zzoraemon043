@@ -182,6 +182,9 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [tafia/calamine#840](https://github.com/tafia/calamine/pull/840): read `e` and `g` as era year and era name tokens, so formats such as `ggge` or `[$-404]e` are detected as dates
 - [dgorissen/pycel#188](https://github.com/dgorissen/pycel/pull/188): return #NUM! from BITLSHIFT() and BITRSHIFT() when the result goes past 48 bits, and match Excel for zero and large shifts
 - [Salamek/cron-descriptor#138](https://github.com/Salamek/cron-descriptor/pull/138): describe `L-N` (days before the last day of the month) in every locale instead of dropping the day part
+- [taoqf/node-html-parser#336](https://github.com/taoqf/node-html-parser/pull/336): keep `classList` in sync with the `class` attribute after `setAttribute`, `removeAttribute` and `setAttributes`
+- [convert-units/convert-units#376](https://github.com/convert-units/convert-units/pull/376): use the exact foot and US fluid ounce definitions for length, area, volume and volume flow rate conversions
+- [cpburnz/python-pathspec#189](https://github.com/cpburnz/python-pathspec/pull/189): make a trailing `***/` match only directories below it, like Git and `**/`
 
 </details>
 
