@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-120 merged pull requests, including:
+122 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -75,7 +75,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [gpac/mp4box.js#572](https://github.com/gpac/mp4box.js/pull/572): stop seek from throwing on a track without samples
 
 <details>
-<summary>114 more</summary>
+<summary>116 more</summary>
 
 - [EasyLive2D/live2d-py#149](https://github.com/EasyLive2D/live2d-py/pull/149): fix a silent crash when a Live2D model's texture is missing (OpenGL backend)
 - [Kitware/vtk-js#3687](https://github.com/Kitware/vtk-js/pull/3687): fix errors in the KeyboardCameraManipulator example
@@ -191,6 +191,8 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cron-expression-descriptor#232](https://github.com/bradymholt/cron-expression-descriptor/pull/232): fix the Simplified and Traditional Chinese descriptions of `L-n`, `#n` and last weekday expressions, and drop stray trailing spaces
 - [dgorissen/pycel#189](https://github.com/dgorissen/pycel/pull/189): return #VALUE! for text such as `nan`, `inf` and `1_000` instead of reading it as a number, like Excel
 - [dilshod/xlsx2csv#327](https://github.com/dilshod/xlsx2csv/pull/327): read `m` and `mm` next to hours or seconds as minutes in date formats, so `h:mm` no longer prints the month
+- [bradymholt/cron-expression-descriptor#233](https://github.com/bradymholt/cron-expression-descriptor/pull/233): fix the Vietnamese descriptions of `W` and `LW`, which read as "weekend", "first Wednesday" or left "weekday" untranslated
+- [bradymholt/cRonstrue#465](https://github.com/bradymholt/cRonstrue/pull/465): remove stray spaces from Traditional Chinese day descriptions and say 每 N 個月 for "every N months"
 
 </details>
 
@@ -235,7 +237,7 @@ Private repositories. For complete AICL/達楓/青蘋果 (repair in progress) se
 | [hexsleuth](https://github.com/zzoraemon043/hexsleuth) | 讓 AI 從樣本檔推導二進位檔案格式，產出規格書、解析程式與測試（[npm](https://www.npmjs.com/package/hexsleuth)） |
 | [layerdesk](https://github.com/zzoraemon043/layerdesk) | 在瀏覽器整理 PSD 圖層並存回，檢查 Live2D／Spine 拆件問題（[線上試用](https://zzoraemon043.github.io/layerdesk/)） |
 
-其他作品：sqlpane、zhtw-guard、Dev Workbench、Web Mock Studio、opsleuth（說明見上方英文區）。已有 120 個 PR 合併進 PlayCanvas、DuckDB、Dexie、Cherry Studio 等開源專案。
+其他作品：sqlpane、zhtw-guard、Dev Workbench、Web Mock Studio、opsleuth（說明見上方英文區）。已有 122 個 PR 合併進 PlayCanvas、DuckDB、Dexie、Cherry Studio 等開源專案。
 
 <!-- 暫時隱藏
 ### 特殊貢獻
