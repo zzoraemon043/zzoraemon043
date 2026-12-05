@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-127 merged pull requests, including:
+128 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -75,7 +75,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [gpac/mp4box.js#572](https://github.com/gpac/mp4box.js/pull/572): stop seek from throwing on a track without samples
 
 <details>
-<summary>121 more</summary>
+<summary>122 more</summary>
 
 - [EasyLive2D/live2d-py#149](https://github.com/EasyLive2D/live2d-py/pull/149): fix a silent crash when a Live2D model's texture is missing (OpenGL backend)
 - [Kitware/vtk-js#3687](https://github.com/Kitware/vtk-js/pull/3687): fix errors in the KeyboardCameraManipulator example
@@ -198,6 +198,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cRonstrue#466](https://github.com/bradymholt/cRonstrue/pull/466): leave out the "only" preposition before a range that starts a day, month or year list in 13 languages
 - [bradymholt/cron-expression-descriptor#235](https://github.com/bradymholt/cron-expression-descriptor/pull/235): read a year step such as `2016/4` in the last part of a 6 part expression as the year instead of failing
 - [taoqf/node-html-parser#345](https://github.com/taoqf/node-html-parser/pull/345): keep a line break or tab before the first attribute in `toString()` instead of turning it into a space
+- [taoqf/node-html-parser#348](https://github.com/taoqf/node-html-parser/pull/348): leave HTML comments out of `text` and `textContent` when comments are kept, like the DOM
 
 </details>
 
@@ -242,7 +243,7 @@ Private repositories. For complete AICL/達楓/青蘋果 (repair in progress) se
 | [hexsleuth](https://github.com/zzoraemon043/hexsleuth) | 讓 AI 從樣本檔推導二進位檔案格式，產出規格書、解析程式與測試（[npm](https://www.npmjs.com/package/hexsleuth)） |
 | [layerdesk](https://github.com/zzoraemon043/layerdesk) | 在瀏覽器整理 PSD 圖層並存回，檢查 Live2D／Spine 拆件問題（[線上試用](https://zzoraemon043.github.io/layerdesk/)） |
 
-其他作品：sqlpane、zhtw-guard、Dev Workbench、Web Mock Studio、opsleuth（說明見上方英文區）。已有 127 個 PR 合併進 PlayCanvas、DuckDB、Dexie、Cherry Studio 等開源專案。
+其他作品：sqlpane、zhtw-guard、Dev Workbench、Web Mock Studio、opsleuth（說明見上方英文區）。已有 128 個 PR 合併進 PlayCanvas、DuckDB、Dexie、Cherry Studio 等開源專案。
 
 <!-- 暫時隱藏
 ### 特殊貢獻
