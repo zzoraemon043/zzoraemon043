@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-123 merged pull requests, including:
+124 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -75,7 +75,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [gpac/mp4box.js#572](https://github.com/gpac/mp4box.js/pull/572): stop seek from throwing on a track without samples
 
 <details>
-<summary>117 more</summary>
+<summary>118 more</summary>
 
 - [EasyLive2D/live2d-py#149](https://github.com/EasyLive2D/live2d-py/pull/149): fix a silent crash when a Live2D model's texture is missing (OpenGL backend)
 - [Kitware/vtk-js#3687](https://github.com/Kitware/vtk-js/pull/3687): fix errors in the KeyboardCameraManipulator example
@@ -194,6 +194,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cron-expression-descriptor#233](https://github.com/bradymholt/cron-expression-descriptor/pull/233): fix the Vietnamese descriptions of `W` and `LW`, which read as "weekend", "first Wednesday" or left "weekday" untranslated
 - [bradymholt/cRonstrue#465](https://github.com/bradymholt/cRonstrue/pull/465): remove stray spaces from Traditional Chinese day descriptions and say 每 N 個月 for "every N months"
 - [dgorissen/pycel#190](https://github.com/dgorissen/pycel/pull/190): read text such as `1,000`, `12%` and `$5` as numbers in operators and number arguments, like Excel
+- [bradymholt/cron-expression-descriptor#234](https://github.com/bradymholt/cron-expression-descriptor/pull/234): fix spacing in the Hungarian, Japanese and Persian descriptions of hour lists, which had leading or doubled spaces
 
 </details>
 
