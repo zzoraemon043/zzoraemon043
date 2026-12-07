@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-145 merged pull requests, including:
+148 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -75,7 +75,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [gpac/mp4box.js#572](https://github.com/gpac/mp4box.js/pull/572): stop seek from throwing on a track without samples
 
 <details>
-<summary>139 more</summary>
+<summary>142 more</summary>
 
 - [EasyLive2D/live2d-py#149](https://github.com/EasyLive2D/live2d-py/pull/149): fix a silent crash when a Live2D model's texture is missing (OpenGL backend)
 - [Kitware/vtk-js#3687](https://github.com/Kitware/vtk-js/pull/3687): fix errors in the KeyboardCameraManipulator example
@@ -216,6 +216,9 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [MathNya/umya-spreadsheet#442](https://github.com/MathNya/umya-spreadsheet/pull/442): format percent values like other numbers, so `0.00 %`, `#,##0.0%` and an escaped `\%` print like Excel
 - [dgorissen/pycel#195](https://github.com/dgorissen/pycel/pull/195): read text such as `$ 5`, `5 %`, `$-5` and `%5` as numbers, like Excel
 - [ironcalc/IronCalc#1850](https://github.com/ironcalc/IronCalc/pull/1850): treat a result too big for a number as a #NUM! error inside formulas, so ISERROR and IFERROR catch EXP(1000) and FACT(171)
+- [ironcalc/IronCalc#1876](https://github.com/ironcalc/IronCalc/pull/1876): give the right ISODD and ISEVEN answer for numbers above 2^63, like Excel
+- [catamphetamine/write-excel-file#23](https://github.com/catamphetamine/write-excel-file/pull/23): reject duplicate sheet names and sheet names that start or end with an apostrophe, which Excel cannot open
+- [catamphetamine/read-excel-file#140](https://github.com/catamphetamine/read-excel-file/pull/140): read Excel serial dates before March 1st, 1900 without losing a day
 
 </details>
 
@@ -260,7 +263,7 @@ Private repositories. For complete AICL/達楓/青蘋果 (repair in progress) se
 | [hexsleuth](https://github.com/zzoraemon043/hexsleuth) | 讓 AI 從樣本檔推導二進位檔案格式，產出規格書、解析程式與測試（[npm](https://www.npmjs.com/package/hexsleuth)） |
 | [layerdesk](https://github.com/zzoraemon043/layerdesk) | 在瀏覽器整理 PSD 圖層並存回，檢查 Live2D／Spine 拆件問題（[線上試用](https://zzoraemon043.github.io/layerdesk/)） |
 
-其他作品：sqlpane、zhtw-guard、Dev Workbench、Web Mock Studio、opsleuth（說明見上方英文區）。已有 145 個 PR 合併進 PlayCanvas、DuckDB、Dexie、Cherry Studio 等開源專案。
+其他作品：sqlpane、zhtw-guard、Dev Workbench、Web Mock Studio、opsleuth（說明見上方英文區）。已有 148 個 PR 合併進 PlayCanvas、DuckDB、Dexie、Cherry Studio 等開源專案。
 
 <!-- 暫時隱藏
 ### 特殊貢獻
