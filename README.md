@@ -238,6 +238,8 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [catamphetamine/write-excel-file#26](https://github.com/catamphetamine/write-excel-file/pull/26): escape text that looks like an `_xHHHH_` sequence so Excel and readers show it unchanged
 - [Salamek/cron-descriptor#150](https://github.com/Salamek/cron-descriptor/pull/150): drop the ja_JP and fa_IR separator left before ranges inside a list
 - [translate/translate#6821](https://github.com/translate/translate/pull/6821): read octal and hex escapes in PO files like GNU gettext
+- [bradymholt/cRonstrue#474](https://github.com/bradymholt/cRonstrue/pull/474): fix Bulgarian ordinal spellings, a Latin letter, a missing space and a doubled word
+- [bradymholt/cron-expression-descriptor#241](https://github.com/bradymholt/cron-expression-descriptor/pull/241): fix Kazakh day-of-month descriptions and Turkish L-n and W
 
 </details>
 
