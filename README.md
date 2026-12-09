@@ -234,6 +234,9 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [taoqf/node-html-parser#353](https://github.com/taoqf/node-html-parser/pull/353): let `classList.toggle` take the `force` argument and return whether the class is present, like the DOM
 - [gkjohnson/three-mesh-bvh#1038](https://github.com/gkjohnson/three-mesh-bvh/pull/1038): keep `LineBVH` root ranges from going negative when a line has no segments
 - [taoqf/node-html-parser#354](https://github.com/taoqf/node-html-parser/pull/354): let `classList.add` and `remove` take several class names and reject empty ones, like the DOM
+- [dgorissen/pycel#197](https://github.com/dgorissen/pycel/pull/197): return the right date from DATE() for zero or negative days and for months that change the year, like Excel
+- [catamphetamine/write-excel-file#26](https://github.com/catamphetamine/write-excel-file/pull/26): escape text that looks like an `_xHHHH_` sequence so Excel and readers show it unchanged
+- [Salamek/cron-descriptor#150](https://github.com/Salamek/cron-descriptor/pull/150): drop the ja_JP and fa_IR separator left before ranges inside a list
 
 </details>
 
