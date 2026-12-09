@@ -237,6 +237,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dgorissen/pycel#197](https://github.com/dgorissen/pycel/pull/197): return the right date from DATE() for zero or negative days and for months that change the year, like Excel
 - [catamphetamine/write-excel-file#26](https://github.com/catamphetamine/write-excel-file/pull/26): escape text that looks like an `_xHHHH_` sequence so Excel and readers show it unchanged
 - [Salamek/cron-descriptor#150](https://github.com/Salamek/cron-descriptor/pull/150): drop the ja_JP and fa_IR separator left before ranges inside a list
+- [translate/translate#6821](https://github.com/translate/translate/pull/6821): read octal and hex escapes in PO files like GNU gettext
 
 </details>
 
