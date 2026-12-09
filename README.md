@@ -233,6 +233,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [gkjohnson/three-mesh-bvh#1028](https://github.com/gkjohnson/three-mesh-bvh/pull/1028): close a LineLoop at the start of its draw range instead of at index 0
 - [taoqf/node-html-parser#353](https://github.com/taoqf/node-html-parser/pull/353): let `classList.toggle` take the `force` argument and return whether the class is present, like the DOM
 - [gkjohnson/three-mesh-bvh#1038](https://github.com/gkjohnson/three-mesh-bvh/pull/1038): keep `LineBVH` root ranges from going negative when a line has no segments
+- [taoqf/node-html-parser#354](https://github.com/taoqf/node-html-parser/pull/354): let `classList.add` and `remove` take several class names and reject empty ones, like the DOM
 
 </details>
 
