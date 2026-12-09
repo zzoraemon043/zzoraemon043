@@ -232,6 +232,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [Salamek/cron-descriptor#145](https://github.com/Salamek/cron-descriptor/pull/145): describe a leading stepped range or start inside a list, e.g. "and in October" for `1-5/2,10`
 - [gkjohnson/three-mesh-bvh#1028](https://github.com/gkjohnson/three-mesh-bvh/pull/1028): close a LineLoop at the start of its draw range instead of at index 0
 - [taoqf/node-html-parser#353](https://github.com/taoqf/node-html-parser/pull/353): let `classList.toggle` take the `force` argument and return whether the class is present, like the DOM
+- [gkjohnson/three-mesh-bvh#1038](https://github.com/gkjohnson/three-mesh-bvh/pull/1038): keep `LineBVH` root ranges from going negative when a line has no segments
 
 </details>
 
