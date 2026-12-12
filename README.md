@@ -240,6 +240,10 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [translate/translate#6821](https://github.com/translate/translate/pull/6821): read octal and hex escapes in PO files like GNU gettext
 - [bradymholt/cRonstrue#474](https://github.com/bradymholt/cRonstrue/pull/474): fix Bulgarian ordinal spellings, a Latin letter, a missing space and a doubled word
 - [bradymholt/cron-expression-descriptor#241](https://github.com/bradymholt/cron-expression-descriptor/pull/241): fix Kazakh day-of-month descriptions and Turkish L-n and W
+- [ironcalc/IronCalc#1889](https://github.com/ironcalc/IronCalc/pull/1889): return #VALUE! from SUBSTITUTE when the instance number is a boolean, like Excel
+- [PHPOffice/PhpSpreadsheet#5177](https://github.com/PHPOffice/PhpSpreadsheet/pull/5177): keep INT results outside the integer range as floats instead of overflowing
+- [openspout/openspout#456](https://github.com/openspout/openspout/pull/456): read `aaa` and `aaaa` as day-of-the-week date codes in XLSX number formats
+- [MathNya/umya-spreadsheet#444](https://github.com/MathNya/umya-spreadsheet/pull/444): put the minus sign before the text in front of a number, like Excel
 
 </details>
 
