@@ -244,6 +244,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [PHPOffice/PhpSpreadsheet#5177](https://github.com/PHPOffice/PhpSpreadsheet/pull/5177): keep INT results outside the integer range as floats instead of overflowing
 - [openspout/openspout#456](https://github.com/openspout/openspout/pull/456): read `aaa` and `aaaa` as day-of-the-week date codes in XLSX number formats
 - [MathNya/umya-spreadsheet#444](https://github.com/MathNya/umya-spreadsheet/pull/444): put the minus sign before the text in front of a number, like Excel
+- [dgorissen/pycel#202](https://github.com/dgorissen/pycel/pull/202): drop the minus sign in TEXT() when a negative value rounds to zero, like Excel
 
 </details>
 
