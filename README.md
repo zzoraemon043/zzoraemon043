@@ -245,6 +245,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [openspout/openspout#456](https://github.com/openspout/openspout/pull/456): read `aaa` and `aaaa` as day-of-the-week date codes in XLSX number formats
 - [MathNya/umya-spreadsheet#444](https://github.com/MathNya/umya-spreadsheet/pull/444): put the minus sign before the text in front of a number, like Excel
 - [dgorissen/pycel#202](https://github.com/dgorissen/pycel/pull/202): drop the minus sign in TEXT() when a negative value rounds to zero, like Excel
+- [dgorissen/pycel#203](https://github.com/dgorissen/pycel/pull/203): divide by 1000 for each comma after the last digit placeholder in TEXT() number formats (`#,##0,`, `0.0,,`), like Excel
 
 </details>
 
