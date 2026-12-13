@@ -247,6 +247,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dgorissen/pycel#202](https://github.com/dgorissen/pycel/pull/202): drop the minus sign in TEXT() when a negative value rounds to zero, like Excel
 - [dgorissen/pycel#203](https://github.com/dgorissen/pycel/pull/203): divide by 1000 for each comma after the last digit placeholder in TEXT() number formats (`#,##0,`, `0.0,,`), like Excel
 - [abey79/vpype#883](https://github.com/abey79/vpype/pull/883): fix the width of the US Executive page size (184.15 mm, not 185.15 mm)
+- [catamphetamine/read-excel-file#143](https://github.com/catamphetamine/read-excel-file/pull/143): read cells with elapsed time formats of three or more letters (`[hhh]`, `[sss]`) as dates instead of numbers
 
 </details>
 
