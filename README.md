@@ -256,6 +256,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cRonstrue#480](https://github.com/bradymholt/cRonstrue/pull/480): remove doubled spaces around Chinese (Simplified) day numbers
 - [catamphetamine/read-excel-file#144](https://github.com/catamphetamine/read-excel-file/pull/144): read time-only cells in Strict OpenXML files that use the 1904 date system against the 1904 epoch
 - [dilshod/xlsx2csv#332](https://github.com/dilshod/xlsx2csv/pull/332): keep the case of AM/PM markers and read `A/P` in date formats, like Excel
+- [qwersyk/Newelle#497](https://github.com/qwersyk/Newelle/pull/497): set the Python gettext domain at launch so modules that import gettext show translated strings
 
 </details>
 
