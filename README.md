@@ -258,6 +258,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dilshod/xlsx2csv#332](https://github.com/dilshod/xlsx2csv/pull/332): keep the case of AM/PM markers and read `A/P` in date formats, like Excel
 - [qwersyk/Newelle#497](https://github.com/qwersyk/Newelle/pull/497): set the Python gettext domain at launch so modules that import gettext show translated strings
 - [bitranox/igittigitt#56](https://github.com/bitranox/igittigitt/pull/56): match bracket expressions that list a slash, such as `[d/]` and `src/[!/]`, as git does
+- [dgorissen/pycel#213](https://github.com/dgorissen/pycel/pull/213): put thousands separators between the leading zeros in TEXT() number formats such as `0,000`, like Excel
 
 </details>
 
