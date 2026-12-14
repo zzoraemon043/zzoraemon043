@@ -257,6 +257,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [catamphetamine/read-excel-file#144](https://github.com/catamphetamine/read-excel-file/pull/144): read time-only cells in Strict OpenXML files that use the 1904 date system against the 1904 epoch
 - [dilshod/xlsx2csv#332](https://github.com/dilshod/xlsx2csv/pull/332): keep the case of AM/PM markers and read `A/P` in date formats, like Excel
 - [qwersyk/Newelle#497](https://github.com/qwersyk/Newelle/pull/497): set the Python gettext domain at launch so modules that import gettext show translated strings
+- [bitranox/igittigitt#56](https://github.com/bitranox/igittigitt/pull/56): match bracket expressions that list a slash, such as `[d/]` and `src/[!/]`, as git does
 
 </details>
 
