@@ -255,6 +255,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cron-expression-descriptor#244](https://github.com/bradymholt/cron-expression-descriptor/pull/244): fix Spanish ordinals before day names and the es-MX weekday nearest a day
 - [bradymholt/cRonstrue#480](https://github.com/bradymholt/cRonstrue/pull/480): remove doubled spaces around Chinese (Simplified) day numbers
 - [catamphetamine/read-excel-file#144](https://github.com/catamphetamine/read-excel-file/pull/144): read time-only cells in Strict OpenXML files that use the 1904 date system against the 1904 epoch
+- [dilshod/xlsx2csv#332](https://github.com/dilshod/xlsx2csv/pull/332): keep the case of AM/PM markers and read `A/P` in date formats, like Excel
 
 </details>
 
