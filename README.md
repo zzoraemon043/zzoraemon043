@@ -251,6 +251,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [Hexagon/croner#502](https://github.com/Hexagon/croner/pull/502): use the Swedish ordinal `2:a`, not `2:e`, for step values in describe()
 - [catamphetamine/write-excel-file#28](https://github.com/catamphetamine/write-excel-file/pull/28): escape double quotes in conditional formatting string values so Excel can open the file
 - [Salamek/cron-descriptor#159](https://github.com/Salamek/cron-descriptor/pull/159): drop stray spaces in the cs_CZ, fa_IR, vi_VN, zh_CN and zh_TW descriptions
+- [Salamek/cron-descriptor#160](https://github.com/Salamek/cron-descriptor/pull/160): give the year-only text its own message ID in 11 locales so their catalogs compile with GNU msgfmt
 
 </details>
 
