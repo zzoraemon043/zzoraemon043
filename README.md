@@ -261,6 +261,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dgorissen/pycel#213](https://github.com/dgorissen/pycel/pull/213): put thousands separators between the leading zeros in TEXT() number formats such as `0,000`, like Excel
 - [bradymholt/cRonstrue#482](https://github.com/bradymholt/cRonstrue/pull/482): translate the `W` weekday as a working day in Spanish, Catalan, Italian, Portuguese, Persian and Arabic
 - [bradymholt/cron-expression-descriptor#245](https://github.com/bradymholt/cron-expression-descriptor/pull/245): translate the `W` weekday as a working day in Spanish, Italian, Portuguese, Romanian, Persian and Swedish
+- [dgorissen/pycel#228](https://github.com/dgorissen/pycel/pull/228): show numbers as General in TEXT() when the format only has a text section such as `@`, instead of raising `IndexError`
 
 </details>
 
