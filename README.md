@@ -263,6 +263,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cron-expression-descriptor#245](https://github.com/bradymholt/cron-expression-descriptor/pull/245): translate the `W` weekday as a working day in Spanish, Italian, Portuguese, Romanian, Persian and Swedish
 - [dgorissen/pycel#228](https://github.com/dgorissen/pycel/pull/228): show numbers as General in TEXT() when the format only has a text section such as `@`, instead of raising `IndexError`
 - [bitranox/igittigitt#57](https://github.com/bitranox/igittigitt/pull/57): treat a pattern with an unclosed `[` as matching nothing, as git does, instead of a literal `[`
+- [bradymholt/cron-expression-descriptor#246](https://github.com/bradymholt/cron-expression-descriptor/pull/246): describe `1W` and `15W` in Hebrew as the working day, without a doubled `יום`
 
 </details>
 
