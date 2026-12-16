@@ -268,6 +268,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [Salamek/cron-descriptor#163](https://github.com/Salamek/cron-descriptor/pull/163): describe each item of a list of steps on its own, e.g. `0-30/10,40-59/5`, instead of wrapping the whole list in the field wording
 - [MathNya/umya-spreadsheet#454](https://github.com/MathNya/umya-spreadsheet/pull/454): read `m` and `mm` after an hour code, or next to seconds, as minutes in date formats, like Excel
 - [Salamek/cron-descriptor#165](https://github.com/Salamek/cron-descriptor/pull/165): describe a leading step on its own when a later list item is also a step, e.g. `2-10/3,20,5/7`, and keep `every day` for a `/1` step
+- [harttle/liquidjs#1020](https://github.com/harttle/liquidjs/pull/1020): truncate a fractional digits argument in `round`, like Ruby Liquid
 
 </details>
 
