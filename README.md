@@ -271,6 +271,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [harttle/liquidjs#1020](https://github.com/harttle/liquidjs/pull/1020): truncate a fractional digits argument in `round`, like Ruby Liquid
 - [catamphetamine/read-excel-file#145](https://github.com/catamphetamine/read-excel-file/pull/145): read cells with date codes written next to each other (`yyyymmdd`, `hhmm`) as dates instead of numbers
 - [dgorissen/pycel#231](https://github.com/dgorissen/pycel/pull/231): pad unused `?` digit placeholders in TEXT() with spaces instead of zeros, like Excel
+- [bradymholt/cron-expression-descriptor#248](https://github.com/bradymholt/cron-expression-descriptor/pull/248): put the Chinese "starting" word after the start value in zh-Hans and zh-Hant
 
 </details>
 
