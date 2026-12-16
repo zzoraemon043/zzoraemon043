@@ -266,6 +266,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cron-expression-descriptor#246](https://github.com/bradymholt/cron-expression-descriptor/pull/246): describe `1W` and `15W` in Hebrew as the working day, without a doubled `יום`
 - [pallets-eco/croniter#341](https://github.com/pallets-eco/croniter/pull/341): document that the last-weekday form `L5` intersects with a restricted day of month like `#`, with regression tests
 - [Salamek/cron-descriptor#163](https://github.com/Salamek/cron-descriptor/pull/163): describe each item of a list of steps on its own, e.g. `0-30/10,40-59/5`, instead of wrapping the whole list in the field wording
+- [MathNya/umya-spreadsheet#454](https://github.com/MathNya/umya-spreadsheet/pull/454): read `m` and `mm` after an hour code, or next to seconds, as minutes in date formats, like Excel
 
 </details>
 
