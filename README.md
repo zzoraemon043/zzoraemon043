@@ -272,6 +272,8 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [catamphetamine/read-excel-file#145](https://github.com/catamphetamine/read-excel-file/pull/145): read cells with date codes written next to each other (`yyyymmdd`, `hhmm`) as dates instead of numbers
 - [dgorissen/pycel#231](https://github.com/dgorissen/pycel/pull/231): pad unused `?` digit placeholders in TEXT() with spaces instead of zeros, like Excel
 - [bradymholt/cron-expression-descriptor#248](https://github.com/bradymholt/cron-expression-descriptor/pull/248): put the Chinese "starting" word after the start value in zh-Hans and zh-Hant
+- [bradymholt/cRonstrue#486](https://github.com/bradymholt/cRonstrue/pull/486): translate the `W` weekday as a working day in Finnish, and fix the Hebrew and Burmese `W` wording
+- [dgorissen/pycel#232](https://github.com/dgorissen/pycel/pull/232): accept only the base's digits in BIN2DEC(), OCT2DEC() and HEX2DEC(), and read an empty string as 0, like Excel
 
 </details>
 
