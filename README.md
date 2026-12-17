@@ -276,6 +276,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dgorissen/pycel#232](https://github.com/dgorissen/pycel/pull/232): accept only the base's digits in BIN2DEC(), OCT2DEC() and HEX2DEC(), and read an empty string as 0, like Excel
 - [Salamek/cron-descriptor#172](https://github.com/Salamek/cron-descriptor/pull/172): describe a start with a step of 1 in a list, e.g. `1,5/1`, as "every hour" or a month range instead of "every 1 hours"
 - [translate/translate#6842](https://github.com/translate/translate/pull/6842): end a `.properties` key at the delimiter that follows an even run of backslashes (`key\\=value`), like Java
+- [fabricjs/fabric.js#11233](https://github.com/fabricjs/fabric.js/pull/11233): add a regression test that sibling gradients survive an SVG image that fails to load
 
 </details>
 
