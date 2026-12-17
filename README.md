@@ -274,6 +274,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cron-expression-descriptor#248](https://github.com/bradymholt/cron-expression-descriptor/pull/248): put the Chinese "starting" word after the start value in zh-Hans and zh-Hant
 - [bradymholt/cRonstrue#486](https://github.com/bradymholt/cRonstrue/pull/486): translate the `W` weekday as a working day in Finnish, and fix the Hebrew and Burmese `W` wording
 - [dgorissen/pycel#232](https://github.com/dgorissen/pycel/pull/232): accept only the base's digits in BIN2DEC(), OCT2DEC() and HEX2DEC(), and read an empty string as 0, like Excel
+- [Salamek/cron-descriptor#172](https://github.com/Salamek/cron-descriptor/pull/172): describe a start with a step of 1 in a list, e.g. `1,5/1`, as "every hour" or a month range instead of "every 1 hours"
 
 </details>
 
