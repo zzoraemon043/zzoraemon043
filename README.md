@@ -277,6 +277,9 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [Salamek/cron-descriptor#172](https://github.com/Salamek/cron-descriptor/pull/172): describe a start with a step of 1 in a list, e.g. `1,5/1`, as "every hour" or a month range instead of "every 1 hours"
 - [translate/translate#6842](https://github.com/translate/translate/pull/6842): end a `.properties` key at the delimiter that follows an even run of backslashes (`key\\=value`), like Java
 - [fabricjs/fabric.js#11233](https://github.com/fabricjs/fabric.js/pull/11233): add a regression test that sibling gradients survive an SVG image that fails to load
+- [mozman/ezdxf#1525](https://github.com/mozman/ezdxf/pull/1525): support microinches, mils and the US survey units in `conversion_factor`, which raised TypeError for them
+- [bradymholt/cron-expression-descriptor#249](https://github.com/bradymholt/cron-expression-descriptor/pull/249): describe `L` and `LW` items of a day-of-month list on their own
+- [bradymholt/cRonstrue#493](https://github.com/bradymholt/cRonstrue/pull/493): describe an `L` item of a day-of-month list on its own
 
 </details>
 
