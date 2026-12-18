@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-216 merged pull requests, including:
+217 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -75,7 +75,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [gpac/mp4box.js#572](https://github.com/gpac/mp4box.js/pull/572): stop seek from throwing on a track without samples
 
 <details>
-<summary>210 more</summary>
+<summary>211 more</summary>
 
 - [EasyLive2D/live2d-py#149](https://github.com/EasyLive2D/live2d-py/pull/149): fix a silent crash when a Live2D model's texture is missing (OpenGL backend)
 - [Kitware/vtk-js#3687](https://github.com/Kitware/vtk-js/pull/3687): fix errors in the KeyboardCameraManipulator example
@@ -287,6 +287,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [Salamek/cron-descriptor#175](https://github.com/Salamek/cron-descriptor/pull/175): translate `W` as the nearest weekday (working day) in the es_ES, it_IT, pt_PT, ro_RO, fa_IR, he_IL, cs_CZ and vi_VN locales
 - [mozman/ezdxf#1527](https://github.com/mozman/ezdxf/pull/1527): keep the external and outermost flags when converting hatch polyline paths to edge paths, so curved holes stay open after non-uniform scaling
 - [AlaSQL/alasql#3210](https://github.com/AlaSQL/alasql/pull/3210): re-read `IN` and `NOT IN` subqueries in a `WHILE` condition on every round instead of reusing the first result
+- [dgorissen/pycel#234](https://github.com/dgorissen/pycel/pull/234): show `_` and the character after it as one space in TEXT() number formats, like Excel
 
 </details>
 
