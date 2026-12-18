@@ -283,6 +283,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dgorissen/pycel#233](https://github.com/dgorissen/pycel/pull/233): read numeric text and check `places` in DEC2BIN(), DEC2OCT() and DEC2HEX(), like Excel
 - [bendrucker/postgres-date#45](https://github.com/bendrucker/postgres-date/pull/45) (merged via [#47](https://github.com/bendrucker/postgres-date/pull/47)): keep Feb 29 of 1 BC when parsing years 0 to 99 instead of rolling over to Mar 1
 - [PHPOffice/PhpSpreadsheet#5216](https://github.com/PHPOffice/PhpSpreadsheet/pull/5216): make SWITCH() match only values of the same type, as Excel does, so `1` no longer matches `TRUE` or `"1"`
+- [ExcelDataReader/ExcelDataReader#800](https://github.com/ExcelDataReader/ExcelDataReader/pull/800): stop reading `[Magenta]` number formats as elapsed time, so magenta numeric cells no longer come back as `TimeSpan`
 
 </details>
 
