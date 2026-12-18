@@ -281,6 +281,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [bradymholt/cron-expression-descriptor#249](https://github.com/bradymholt/cron-expression-descriptor/pull/249): describe `L` and `LW` items of a day-of-month list on their own
 - [bradymholt/cRonstrue#493](https://github.com/bradymholt/cRonstrue/pull/493): describe an `L` item of a day-of-month list on its own
 - [dgorissen/pycel#233](https://github.com/dgorissen/pycel/pull/233): read numeric text and check `places` in DEC2BIN(), DEC2OCT() and DEC2HEX(), like Excel
+- [bendrucker/postgres-date#45](https://github.com/bendrucker/postgres-date/pull/45) (merged via [#47](https://github.com/bendrucker/postgres-date/pull/47)): keep Feb 29 of 1 BC when parsing years 0 to 99 instead of rolling over to Mar 1
 
 </details>
 
