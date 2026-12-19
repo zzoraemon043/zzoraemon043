@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-220 merged pull requests, including:
+221 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -291,6 +291,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [dgorissen/pycel#235](https://github.com/dgorissen/pycel/pull/235): keep an empty last section in TEXT() number formats, so `TEXT(-5,"0;")` returns an empty string like Excel
 - [avoidwork/filesize.js#462](https://github.com/avoidwork/filesize.js/pull/462): apply `roundingMethod` when `precision` moves the value to the next unit, so `floor` no longer rounds 195000 up to 0.20 MB
 - [Salamek/cron-descriptor#176](https://github.com/Salamek/cron-descriptor/pull/176): fix the Chinese word order for a step's starting point and the nth weekday, and add the month measure word
+- [catamphetamine/read-excel-file#146](https://github.com/catamphetamine/read-excel-file/pull/146): read text cells like `"1.50"` and `"2.0"` as numbers in the `Number` type
 
 </details>
 
