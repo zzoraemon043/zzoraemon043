@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-221 merged pull requests, including:
+222 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -292,6 +292,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [avoidwork/filesize.js#462](https://github.com/avoidwork/filesize.js/pull/462): apply `roundingMethod` when `precision` moves the value to the next unit, so `floor` no longer rounds 195000 up to 0.20 MB
 - [Salamek/cron-descriptor#176](https://github.com/Salamek/cron-descriptor/pull/176): fix the Chinese word order for a step's starting point and the nth weekday, and add the month measure word
 - [catamphetamine/read-excel-file#146](https://github.com/catamphetamine/read-excel-file/pull/146): read text cells like `"1.50"` and `"2.0"` as numbers in the `Number` type
+- [catamphetamine/write-excel-file#29](https://github.com/catamphetamine/write-excel-file/pull/29): write a `Date` in a conditional formatting rule as an Excel serial number so the file opens
 
 </details>
 
