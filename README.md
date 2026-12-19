@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-218 merged pull requests, including:
+219 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -289,6 +289,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [AlaSQL/alasql#3210](https://github.com/AlaSQL/alasql/pull/3210): re-read `IN` and `NOT IN` subqueries in a `WHILE` condition on every round instead of reusing the first result
 - [dgorissen/pycel#234](https://github.com/dgorissen/pycel/pull/234): show `_` and the character after it as one space in TEXT() number formats, like Excel
 - [dgorissen/pycel#235](https://github.com/dgorissen/pycel/pull/235): keep an empty last section in TEXT() number formats, so `TEXT(-5,"0;")` returns an empty string like Excel
+- [avoidwork/filesize.js#462](https://github.com/avoidwork/filesize.js/pull/462): apply `roundingMethod` when `precision` moves the value to the next unit, so `floor` no longer rounds 195000 up to 0.20 MB
 
 </details>
 
