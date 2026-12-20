@@ -294,7 +294,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [catamphetamine/read-excel-file#146](https://github.com/catamphetamine/read-excel-file/pull/146): read text cells like `"1.50"` and `"2.0"` as numbers in the `Number` type
 - [catamphetamine/write-excel-file#29](https://github.com/catamphetamine/write-excel-file/pull/29): write a `Date` in a conditional formatting rule as an Excel serial number so the file opens
 - [yhirose/cpp-httplib#2737](https://github.com/yhirose/cpp-httplib/pull/2737): keep single characters, `put()` and `std::endl` written to a `DataSink` stream instead of dropping the rest of the response body
-- [mozman/ezdxf#1530](https://github.com/mozman/ezdxf/pull/1530): round `float2transparency()` so all 256 alpha values survive the round trip with `transparency2float()`
+- [mozman/ezdxf#1530](https://github.com/mozman/ezdxf/pull/1530): absorb the float error in `float2transparency()` so all 256 alpha values survive the round trip with `transparency2float()`
 
 </details>
 
