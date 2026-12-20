@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-226 merged pull requests, including:
+227 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -297,6 +297,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [mozman/ezdxf#1530](https://github.com/mozman/ezdxf/pull/1530): absorb the float error in `float2transparency()` so all 256 alpha values survive the round trip with `transparency2float()`
 - [dgorissen/pycel#236](https://github.com/dgorissen/pycel/pull/236): leave out a color like `[Red]` in TEXT() number formats instead of returning `#VALUE!`, like Excel
 - [avoidwork/filesize.js#467](https://github.com/avoidwork/filesize.js/pull/467): keep a value just below a unit in the unit below it, so `999999999999999` with `roundingMethod: "floor"` reads `999.99 TB` instead of `0.99 PB`
+- [dgorissen/pycel#237](https://github.com/dgorissen/pycel/pull/237): support scientific notation like `0.00E+00` in TEXT() number formats instead of returning `#VALUE!`, like Excel
 
 </details>
 
