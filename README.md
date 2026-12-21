@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-231 merged pull requests, including:
+232 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -302,6 +302,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [mozman/ezdxf#1535](https://github.com/mozman/ezdxf/pull/1535): decode the US survey units 21 to 24 in `units.decode()`, so drawings in US survey feet no longer report no units, and use `Gm` for gigameters
 - [MathNya/umya-spreadsheet#464](https://github.com/MathNya/umya-spreadsheet/pull/464): show `mmmmm` as the first letter of the month and six or more `m` as the full name, like Excel
 - [MathNya/umya-spreadsheet#471](https://github.com/MathNya/umya-spreadsheet/pull/471): accept upper-case date codes such as `YYYY-MM-DD` and `HH:MM:SS`, so they format the date like Excel instead of printing the code
+- [dgorissen/pycel#238](https://github.com/dgorissen/pycel/pull/238): use Excel's 1900 calendar for `ddd` and `dddd` in TEXT(), so serial numbers before March 1900 get the same day name as Excel
 
 </details>
 
