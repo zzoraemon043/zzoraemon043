@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-228 merged pull requests, including:
+229 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -299,6 +299,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [avoidwork/filesize.js#467](https://github.com/avoidwork/filesize.js/pull/467): keep a value just below a unit in the unit below it, so `999999999999999` with `roundingMethod: "floor"` reads `999.99 TB` instead of `0.99 PB`
 - [dgorissen/pycel#237](https://github.com/dgorissen/pycel/pull/237): support scientific notation like `0.00E+00` in TEXT() number formats instead of returning `#VALUE!`, like Excel
 - [bitranox/igittigitt#58](https://github.com/bitranox/igittigitt/pull/58): fold case on Windows the way git does there, only `A` to `Z` and not inside brackets or after a backslash, so `[A]` no longer ignores `a`
+- [mozman/ezdxf#1535](https://github.com/mozman/ezdxf/pull/1535): decode the US survey units 21 to 24 in `units.decode()`, so drawings in US survey feet no longer report no units, and use `Gm` for gigameters
 
 </details>
 
