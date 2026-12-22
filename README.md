@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-235 merged pull requests, including:
+236 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -306,6 +306,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [druxt/druxt.js#1188](https://github.com/druxt/druxt.js/pull/1188): leave an empty exposed filter value out of the view's query, so a cleared filter no longer sends an empty condition to Drupal
 - [Salamek/cron-descriptor#178](https://github.com/Salamek/cron-descriptor/pull/178): fix the Japanese wording for the last day and the nth weekday of the month, which read as "next"
 - [Salamek/cron-descriptor#179](https://github.com/Salamek/cron-descriptor/pull/179): use the language's own separator before a stepped range inside a list, so Japanese and Persian descriptions no longer mix in an English comma
+- [dgorissen/pycel#242](https://github.com/dgorissen/pycel/pull/242): return #VALUE! from TEXT() for day names of dates outside Excel's date range, like Excel
 
 </details>
 
