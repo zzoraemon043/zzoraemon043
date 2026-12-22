@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-239 merged pull requests, including:
+240 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -310,6 +310,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [catamphetamine/read-excel-file#150](https://github.com/catamphetamine/read-excel-file/pull/150): read sheets whose cell styles have no `numFmtId` in detailed mode instead of throwing, and return custom formats with IDs below 164
 - [putoutjs/printer#11](https://github.com/putoutjs/printer/pull/11): print BigInt literals that have no raw text from their value instead of printing nothing
 - [beautifier/js-beautify#2605](https://github.com/beautifier/js-beautify/pull/2605): keep U+2028 and U+2029 inside strings and template literals instead of treating them as line breaks, which changed string values
+- [elboletaire/manga-downloader#689](https://github.com/elboletaire/manga-downloader/pull/689): sanitize the series title in a bundle's file name like chapter and volume names, so titles with characters such as `:` no longer break the file on Windows
 
 </details>
 
