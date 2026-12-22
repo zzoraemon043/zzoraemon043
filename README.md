@@ -65,7 +65,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 
 ### Open source contributions
 
-233 merged pull requests, including:
+234 merged pull requests, including:
 
 - [playcanvas/engine#9798](https://github.com/playcanvas/engine/pull/9798): fix math.smoothstep and smootherstep when min is greater than max
 - [duckdb/duckdb-node-neo#518](https://github.com/duckdb/duckdb-node-neo/pull/518): return one empty column per column for empty query results
@@ -304,6 +304,7 @@ Open a PSD in the browser, rearrange its layers and save it back. Includes a rig
 - [MathNya/umya-spreadsheet#471](https://github.com/MathNya/umya-spreadsheet/pull/471): accept upper-case date codes such as `YYYY-MM-DD` and `HH:MM:SS`, so they format the date like Excel instead of printing the code
 - [dgorissen/pycel#238](https://github.com/dgorissen/pycel/pull/238): use Excel's 1900 calendar for `ddd` and `dddd` in TEXT(), so serial numbers before March 1900 get the same day name as Excel
 - [druxt/druxt.js#1188](https://github.com/druxt/druxt.js/pull/1188): leave an empty exposed filter value out of the view's query, so a cleared filter no longer sends an empty condition to Drupal
+- [Salamek/cron-descriptor#178](https://github.com/Salamek/cron-descriptor/pull/178): fix the Japanese wording for the last day and the nth weekday of the month, which read as "next"
 
 </details>
 
